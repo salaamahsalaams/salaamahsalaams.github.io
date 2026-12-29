@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>May’s House · Learning with May</title>
+  <meta name="description" content="Come in. I’m May. Join me for short Islamic animations about marriage, intimacy, prayer and the 99 Names of Allah. Find me on Instagram and YouTube.">
+  <meta name="theme-color" content="#0034D3">
+  <meta property="og:title" content="May’s House · Learning with May">
+  <meta property="og:description" content="I’m May. I animate what I’m learning about Islam, one short video at a time.">
+  <link rel="canonical" href="https://salaamahsalaams.github.io/">
+  <meta property="og:url" content="https://salaamahsalaams.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://salaamahsalaams.github.io/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A sleeping cat at the arched door of May’s House.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preload" as="font" href="bodoni.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="house.js" defer></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="instagram" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.9" cy="6.3" r=".65" fill="currentColor"/></symbol>
+    <symbol id="youtube" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="4"/><path fill="currentColor" stroke="none" d="M10 8.5v7l6-3.5Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="again" viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 1.5 7M4 4v6h6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="star" viewBox="0 0 20 24"><path fill="currentColor" stroke="none" d="M10 0C11.7 9 12 10 20 12 12 14 11.7 15 10 24 8.3 15 8 14 0 12 8 10 8.3 9 10 0Z"/></symbol>
+  </svg>
+  <header class="brand label"><span>May’s House</span></header>
+  <main>
+    <section class="welcome" aria-labelledby="welcome">
+      <div class="hello">
+        <h1 id="welcome"><span>Come in.</span> What did you need today?</h1>
+        <p>I’m May. I animate what I’m learning about Islam, one short video at a time.</p>
+      </div>
+      <div class="house">
+        <picture>
+          <source media="(min-width: 800px)" srcset="desktop.png">
+          <img src="phone.png" fetchpriority="high" alt="A tabby asleep on the doorstep beneath an arched wooden door, a lantern and a flowering vine.">
+        </picture>
+        <span class="ear" aria-hidden="true"></span>
+      </div>
+      <nav class="channels" aria-label="Find May"></nav>
+    </section>
+    <noscript>Please enable JavaScript to open the doors and see May’s links.</noscript>
+    <section class="hall" aria-labelledby="hall-title">
+      <h2 class="label separator" id="hall-title"><span>Open a door</span></h2>
+      <div id="doors"></div>
+    </section>
+    <div class="separator" aria-hidden="true"><svg class="icon"><use href="#star"/></svg></div>
+    <section class="pause" aria-labelledby="pause-title">
+      <h2 id="pause-title">Sit a minute</h2>
+      <div class="scene window">
+        <img src="window.png" loading="lazy" width="627" height="627" alt="A cushion beside an open window with a curtain stirring in the night air.">
+        <span aria-hidden="true"></span>
+      </div>
+      <div class="prompt">
+        <div aria-live="polite" aria-atomic="true" id="thought"></div>
+        <button class="pill" id="another" type="button"><svg class="icon" aria-hidden="true"><use href="#again"/></svg>Another one</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Social links"></nav>
+    <p>I’m learning too. For a ruling, please ask a scholar you trust.</p>
+  </footer>
+</body>
+</html>
