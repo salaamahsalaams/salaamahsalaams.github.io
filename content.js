@@ -13,6 +13,7 @@ const videos = [
   // { title: "", url: "" },
 ];
 const freeGuides = [
+  { title: "25 Names of Allah · Part 1 (PDF)", url: "library/25-names-of-allah-part-1.pdf" },
   // { title: "", url: "library/" },
 ];
 const products = [
