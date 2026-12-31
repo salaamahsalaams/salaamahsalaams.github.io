@@ -3,7 +3,7 @@
 // A direct link starts with https://. Local PDFs use library/ followed by the filename.
 
 const channels = {
-  instagram: "https://www.instagram.com/mae.ody2sey/",
+  instagram: "https://www.instagram.com/marriagewithmay/",
   youtube: "https://www.youtube.com/@learningislamwithmay",
 };
 
